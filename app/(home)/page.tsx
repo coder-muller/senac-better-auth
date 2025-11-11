@@ -14,7 +14,7 @@ export default function Home() {
 
       <div className="flex flex-col items-center justify-center ">
         <Label className="text-2xl font-bold">Projeto BetterAuth Unisenac</Label>
-        <Label className="text-sm text-gray-500">Projeto de autenticação usando o BetterAuth e Next.js 16</Label>
+        <Label className="text-sm text-muted-foreground">Projeto de autenticação usando o BetterAuth e Next.js 16</Label>
       </div>
       <div className="flex items-center justify-center gap-2">
         <Link href="/login">
